@@ -9,7 +9,7 @@
   },
   "license": "MIT",
   "dependencies": {
-    "astro": "^7.4.13"
+    "astro": "^7.5.4"
   },
   "private": true,
   "type": "module",
